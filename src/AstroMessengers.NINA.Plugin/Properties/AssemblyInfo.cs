@@ -29,8 +29,8 @@ using System.Resources;
 [assembly: AssemblyMetadata("License",                 "MPL-2.0")]
 [assembly: AssemblyMetadata("LicenseURL",              "https://www.mozilla.org/en-US/MPL/2.0/")]
 [assembly: AssemblyMetadata("Homepage",                "https://astro-messengers.io")]
-[assembly: AssemblyMetadata("Repository",              "https://github.com/arcsecond-io/astro-messengers-nina-plugin")]
-[assembly: AssemblyMetadata("ChangelogURL",            "https://github.com/arcsecond-io/astro-messengers-nina-plugin/releases")]
+[assembly: AssemblyMetadata("Repository",              "https://github.com/4pi-tech/astro-messengers-nina-plugin")]
+[assembly: AssemblyMetadata("ChangelogURL",            "https://github.com/4pi-tech/astro-messengers-nina-plugin/releases")]
 [assembly: AssemblyMetadata("Tags",                    "Astro-Messengers.io,Transients,Alerts,GRB,GCN,TNS,Target of Opportunity,Sequencer,Trigger")]
 [assembly: AssemblyMetadata("MinimumApplicationVersion", "3.2.0.0")]
 [assembly: AssemblyMetadata("LongDescription",         @"Turns N.I.N.A. into a target-of-opportunity rig for the transients Astro-Messengers.io (https://astro-messengers.io) follows: GCN (SVOM, Fermi, Einstein Probe, IceCube, LVK), TNS and the alert brokers. Works with NINA 3.2 and 3.3.
@@ -40,4 +40,4 @@ Sign in with your Astro-Messengers.io account (free; if you have an Arcsecond.io
 Put the ""Observe transient alerts"" trigger on your sequence. When an alert arrives and the event can be observed from your site - above your minimum altitude, with an error box small enough, recent enough - the trigger interrupts the sequence at the next instruction (or at once, aborting the current exposure, if you want), builds a target at the event's coordinates from one of your own target templates, runs it, then returns to the interrupted target and resumes guiding. The alert's history on astro-messengers.io shows what each rig did with each event.
 
 Privacy: you sign in with your Astro-Messengers.io account; the password is never stored. The session token is stored encrypted with Windows DPAPI. The plugin sends nothing about your images, profile or settings: only the rig's name and versions, and what it did with each alert.")]
-[assembly: AssemblyMetadata("FeaturedImageURL",        "https://raw.githubusercontent.com/arcsecond-io/astro-messengers-nina-plugin/main/assets/nina-plugin-featured.png")]
+[assembly: AssemblyMetadata("FeaturedImageURL",        "https://raw.githubusercontent.com/4pi-tech/astro-messengers-nina-plugin/main/assets/nina-plugin-featured.png")]

@@ -22,7 +22,7 @@ matches one, Astro-Messengers.io pushes it to NINA, which interrupts the sequenc
 The plugin is not in NINA's plugin manager yet: it installs by hand. It needs NINA 3.2 or 3.3, on Windows.
 
 1. **Get the plugin.** Download `AstroMessengers.NINA.Plugin-<version>.zip` from this repository's
-   [Releases](https://github.com/arcsecond-io/astro-messengers-nina-plugin/releases) page. Before
+   [Releases](https://github.com/4pi-tech/astro-messengers-nina-plugin/releases) page. Before
    extracting it, right-click the zip → *Properties* → tick *Unblock* → *OK*: Windows otherwise blocks a
    downloaded DLL and NINA does not load it.
    *No release yet, or you want the latest code?* Build it with the
